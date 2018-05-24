@@ -16,3 +16,6 @@ In order to share some of the data from within the bot you can use an online syn
 > Notes 
 - Songlist, Playlist & Queue update every 2.5 mins when there is a change. 
 - Your links will be your Streamlabs donation link with #/chatbot/<pagename> at the end
+
+[![IMAGE ALT TEXT](https://i.imgur.com/nQtViRu.png)](https://www.youtube.com/watch?v=kpHQhebwWpc "Streamlabs Chatbot] Share Songlist, Commands etc. the EASY way")
+
