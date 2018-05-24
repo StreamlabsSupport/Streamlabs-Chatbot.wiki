@@ -15,7 +15,21 @@ In order to share some of the data from within the bot you can use an online syn
 
 > Notes 
 - Songlist, Playlist & Queue update every 2.5 mins when there is a change. 
-- Your links will be your Streamlabs donation link with #/chatbot/<pagename> at the end
+- Your links will be your Streamlabs donation link with #/chatbot/pagename at the end
 
-[![IMAGE ALT TEXT](https://i.imgur.com/nQtViRu.png)](https://www.youtube.com/watch?v=kpHQhebwWpc "Streamlabs Chatbot] Share Songlist, Commands etc. the EASY way")
+
+## Customizing the description of commands on donation page
+
+In case you don't like [Adding Points]  [Custom API Reading] etc, in your commands you can add $desc(YOUR_DESCRIPTION_HERE) to the first line of a command followed by an enter which will push a custom description up to the webview. This parameter will be ignored completely and won't appear in chat.  
+
+> Example command in the chatbot  
+![IMAGE ALT TEXT](https://i.gyazo.com/e70f3a566ff9ff74bc6d71e62b251856.png "Example command in the chatbot")  
+
+> Example view without $desc  
+![IMAGE ALT TEXT](https://i.gyazo.com/9da686cde339d5b24ed2b2ebdf80a265.png "Example view without $desc")  
+> Example view with $desc  
+![IMAGE ALT TEXT](https://i.gyazo.com/339cd941bb826e31095b53a38cb36804.png "Example view with $desc")  
+  
+## Video tutorial
+> [![IMAGE ALT TEXT](https://i.imgur.com/nQtViRu.png)](https://www.youtube.com/watch?v=kpHQhebwWpc "Streamlabs Chatbot] Share Songlist, Commands etc. the EASY way")
 
