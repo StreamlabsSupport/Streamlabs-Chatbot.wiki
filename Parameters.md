@@ -1,6 +1,13 @@
-## Basic Parameters
-- $desc(description)  
-  - Special parameter that can be placed on the first line of a command to sync a custom description to the web
+# Parameters Overlook
+- [Users Parameters]()
+- [My Channel Data Parameters]()
+- [Quote parameters]()
+- []()
+- []()
+- []()
+- []()
+- []()
+## Users Parameters
 - $userid
   -  Displays the user’s id, in case of Twitch it’s the user’s name in lower case characters. Make sure to use $userid when using $addpoints, $removepoints, $givepoints parameters.
 - $username
@@ -20,14 +27,12 @@ $addpoints, $removepoints, $givepoints parameters.
   - Displays a random user that has spoken in chat recently. Make use of this parameter when you just want to output a good looking version of their name to chat.
 - $botname
   - Displays the bot’s name
-- $msg
-  - Displays the text after the command
+
+## My Channel Data Parameters
+
 - $mychannel
   - This will be replaced by the channelname where the bot is connected
-- $dummyormsg
-  - This will get replaced by anything behind the command. If there is nothing it be cleared from the response message
-- $dummy
-  - This is a Dummy that will not post the message if there is nothing behindthe command
+
 - $arg1 to $arg9
   - $arg1 will give you the first word after the command and $arg9 the ninth. If these parameters are in the command it expects them to be there if they are not entered the command will not post
 - $argl1 to $argl9
@@ -35,24 +40,45 @@ $addpoints, $removepoints, $givepoints parameters.
 - $num1 to $num9
   - Just like $arg but expects a valid integer (number without decimals)
 - $randnum(max) or $randnum(min,max)
+  - Displays a random number in a specified range
+
+- $dummyormsg
+  - This will get replaced by anything behind the command. If there is nothing it be cleared from the response message
+- $dummy
+  - This is a Dummy that will not post the message if there is nothing behind the command
+
+## Quote parameters
 - $randquote
-- $randextra
+  - Displays a random quote
 - $quotes
+  - Displays the amount of quotes
 - $maxquotes
+  - Displays the highest number quote
+- $randextra
+  - Displays a random value from the extra quotes
+
+
 - $count
+  - Counts the amount of times a command has been used
 - $checkcount(command)
+  - Displays the count of a specific command
 - $commands(NumCommandsPerPage)
+  - Displays a list of all available commands for the user
 - $queuepos(targetid)
+  - This will display the target’s position in the queue
 - $queue(amount)
+  - This will display the first X amount of people in the queue
 - $timers(NumTimersPerPage)
-- $date
-- $time
+  - Displays a list of all available Timers 
 - $sfx(NumSFXPerPage)
-- $currencyname
+  - Displays a list of all available SFX for the user
 - $currentsong and $requestedby
-- $nextsong and $nextrequestedby
+  - Return the current song that is being played through songrequest and the username of the users who requested it
+- $nextsong and $nextrequestedby 
+  - Return the current song that is next in queue and the username of the users who requested it  
 
 ## Currency Parameters
+- $currencyname
 
 ## File Reading Parameters
 
@@ -61,3 +87,9 @@ $addpoints, $removepoints, $givepoints parameters.
 ## File Writing Parameters
 
 ## Miscellaneous Parameters
+- $date
+- $time
+- $msg
+  - Displays the text after the command
+- $desc(description)  
+  - Special parameter that can be placed on the first line of a command to sync a custom description to the web
