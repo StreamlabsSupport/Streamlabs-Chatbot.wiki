@@ -1,12 +1,14 @@
 # Parameters Overlook
 - [Users Parameters]()
 - [My Channel Data Parameters]()
+- [Chat Input Parameters]()
 - [Quote parameters]()
-- []()
-- []()
-- []()
-- []()
-- []()
+- [Currency Parameters]()
+- [Custom API Reading Parameter]()
+- [File Reading Parameters]()
+- [File Writing Parameters]()
+- [Miscellaneous Parameters]()
+
 ## Users Parameters
 - $userid
   -  Displays the user’s id, in case of Twitch it’s the user’s name in lower case characters. Make sure to use $userid when using $addpoints, $removepoints, $givepoints parameters.
@@ -33,6 +35,9 @@ $addpoints, $removepoints, $givepoints parameters.
 - $mychannel
   - This will be replaced by the channelname where the bot is connected
 
+## Chat Input Parameters
+- $msg
+  - Displays the text after the command
 - $arg1 to $arg9
   - $arg1 will give you the first word after the command and $arg9 the ninth. If these parameters are in the command it expects them to be there if they are not entered the command will not post
 - $argl1 to $argl9
@@ -41,7 +46,6 @@ $addpoints, $removepoints, $givepoints parameters.
   - Just like $arg but expects a valid integer (number without decimals)
 - $randnum(max) or $randnum(min,max)
   - Displays a random number in a specified range
-
 - $dummyormsg
   - This will get replaced by anything behind the command. If there is nothing it be cleared from the response message
 - $dummy
@@ -57,21 +61,25 @@ $addpoints, $removepoints, $givepoints parameters.
 - $randextra
   - Displays a random value from the extra quotes
 
-
-- $count
-  - Counts the amount of times a command has been used
-- $checkcount(command)
-  - Displays the count of a specific command
+## Command & Timer info Parameters
+- $desc(description)  
+  - Special parameter that can be placed on the first line of a command to sync a custom description to the web
 - $commands(NumCommandsPerPage)
   - Displays a list of all available commands for the user
-- $queuepos(targetid)
-  - This will display the target’s position in the queue
-- $queue(amount)
-  - This will display the first X amount of people in the queue
 - $timers(NumTimersPerPage)
   - Displays a list of all available Timers 
 - $sfx(NumSFXPerPage)
   - Displays a list of all available SFX for the user
+- $count
+  - Counts the amount of times a command has been used
+- $checkcount(command)
+  - Displays the count of a specific command
+
+- $queuepos(targetid)
+  - This will display the target’s position in the queue
+- $queue(amount)
+  - This will display the first X amount of people in the queue
+
 - $currentsong and $requestedby
   - Return the current song that is being played through songrequest and the username of the users who requested it
 - $nextsong and $nextrequestedby 
@@ -89,7 +97,5 @@ $addpoints, $removepoints, $givepoints parameters.
 ## Miscellaneous Parameters
 - $date
 - $time
-- $msg
-  - Displays the text after the command
-- $desc(description)  
-  - Special parameter that can be placed on the first line of a command to sync a custom description to the web
+
+
