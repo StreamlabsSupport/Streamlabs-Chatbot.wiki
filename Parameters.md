@@ -11,7 +11,9 @@
 - [File Reading Parameters]()
 - [File Writing Parameters]()
 - [Miscellaneous Parameters]()
-
+  - [Date & Time](https://github.com/StreamlabsSupport/Streamlabs-Chatbot/wiki/Parameters#date--time)
+  - [Queue](https://github.com/StreamlabsSupport/Streamlabs-Chatbot/wiki/Parameters/_edit#queue)
+  - [Songrequest](https://github.com/StreamlabsSupport/Streamlabs-Chatbot/wiki/Parameters/_edit#songrequests)
 ## Users Parameters
 - $userid
   -  Displays the user’s id, in case of Twitch it’s the user’s name in lower case characters. Make sure to use $userid when using $addpoints, $removepoints, $givepoints parameters.
