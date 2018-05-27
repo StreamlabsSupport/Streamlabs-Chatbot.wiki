@@ -1,10 +1,13 @@
 # Parameters Overlook
-- [Users Parameters]()
-- [My Channel Data Parameters]()
-- [Chat Input Parameters]()
+- [Users Parameters](https://github.com/StreamlabsSupport/Streamlabs-Chatbot/wiki/Parameters/_edit#users-parameters)
+- [My Channel Data Parameters](https://github.com/StreamlabsSupport/Streamlabs-Chatbot/wiki/Parameters/_edit#my-channel-data-parameters)
+- [User or Target Channel Data Parameters]()
+- [Chat Input Parameters](https://github.com/StreamlabsSupport/Streamlabs-Chatbot/wiki/Parameters/_edit#chat-input-parameters)
 - [Quote parameters]()
 - [Currency Parameters]()
+- [Currency Altering Parameters](https://github.com/StreamlabsSupport/Streamlabs-Chatbot/wiki/Parameters/_edit#currency-altering-parameters)
 - [Custom API Reading Parameter]()
+- [Sub / Follower Counts]()
 - [File Reading Parameters]()
 - [File Writing Parameters]()
 - [Miscellaneous Parameters]()
@@ -31,9 +34,34 @@ $addpoints, $removepoints, $givepoints parameters.
   - Displays the bot’s name
 
 ## My Channel Data Parameters
-
+- $setgame(game) and $settitle(title)
+  - Allows you to set the game & title through a command and create presets for certain games
 - $mychannel
   - This will be replaced by the channelname where the bot is connected
+- $myurl
+  - Displays the twitch channel URL for your stream
+- $mygame
+  - Displays the game you are currently playing
+- $mystatus
+  - Displays your stream title
+- $uptime
+  - Displays for how long the stream has been Live
+- $currenthosts(NumHostsPerPage)
+  - Displays everyone that is currently hosting the stream (Only works when you’re live)
+
+## User or Target Channel Data Parameters
+- $userurl
+  - Displays the user’s twitch channel URL
+- $usergame
+  - Displays the user’s last played/current game
+- $userstatus
+  - Displays the user’s stream title
+- $url
+  - Displays the target’s twitch channel URL
+- $game
+  - Displays the target’s current/last played game
+- $status
+  - Displays the target’s stream title
 
 ## Chat Input Parameters
 - $msg
@@ -74,28 +102,90 @@ $addpoints, $removepoints, $givepoints parameters.
   - Counts the amount of times a command has been used
 - $checkcount(command)
   - Displays the count of a specific command
+  
+  
 
+## Currency Parameters
+- $currencyname
+  - Displays currencyname
+- $points
+  - Displays the amount of points of the user or target
+- $pointstext
+  - Displays the amount of points of the user or target nicely formatted
+- $raids
+  - Displays amount of times the user or target has raided the channel
+- $rank
+  - Displays the users rank
+- $hours
+  - Displays amount of hours the user or target has been in the stream
+- $level
+  - Displays the users level (legacy parameter, $points/50)
+- $toppoints(X)
+  - Displays top X amount of users based on points (Except Caster & Bots)
+- $tophours(X)
+  - Displays top X amount of users based on hours(Except Caster & Bots)
+- $pointspos
+  - Displays the users position in the ranking based on amount of points (local currency only)
+- $hourspos
+  - Displays the users position in the ranking based on amount of hours (local currency only)
+- $nextrankreq
+  - Displays the amount of points/hours the user requires for his next rank
+- $nextrank
+  - Displays the next rank that the user can achieve
+
+## Currency Altering Parameters
+> $addpoints("targetid","min","max","success message","fail message")
+- Adds points to a certain user and sends a message upon succeeding / failing
+> $removepoints("targetid","min","max","success message","fail message","forceremove true or false")
+- Removes points from a certain user and sends a message upon succeeding/failing. Force remove(true/false) removes points even if the user doesn’t have enough.
+> $givepoints("fromid","toid","num","success message","fail message","forcegive true or false")
+- Gives points from one person to another
+> $value [Only Works inside of $addpoints, $givepoints or $removepoints]
+- Gets replaced with the random value between min & max
+> $newbalance(targetid) [Only Works inside of $addpoints, $givepoints or $removepoints]
+- Gets replaced with the remaining balance after a $removepoints, $addpoints or $givepoints transaction
+
+## Sub / Follower Counts
+- $followercount
+  - Displays your streams follower count
+- $subcount
+  - Displays your streams subscriber count
+- $gwsubcount
+  - Displays your streams gamewisp subscriber count  
+
+## File Reading Parameters
+- $readline(FileLocation)
+  - Reads the first line of the document
+- $readrandline(FileLocation)
+  - Reads a random line from the file
+- $readspecificline(FileLocation,LineNum)
+  - Reads a specific line from the file (Starts from 0)  
+
+## Custom API Reading Parameter
+- $readapi(URL)
+  - Displays the text on the URL’s page.  
+
+## File Writing Parameters
+> $savetofile("FileLocation","Text","Success Message","Fail Message")
+- Adds to the end of the file and creates new line
+> $overwritefile("FileLocation","Text","SucceedMsg","FailMsg")
+- Overwrites all the data in the .txt file with the added text
+
+## Miscellaneous Parameters
+### Date & Time
+- $date
+  - Displays the Date based on the format under Quote Settings
+- $time
+  - Displays the caster’s time
+### Queue
 - $queuepos(targetid)
   - This will display the target’s position in the queue
 - $queue(amount)
   - This will display the first X amount of people in the queue
-
+### Songrequests
 - $currentsong and $requestedby
   - Return the current song that is being played through songrequest and the username of the users who requested it
 - $nextsong and $nextrequestedby 
   - Return the current song that is next in queue and the username of the users who requested it  
-
-## Currency Parameters
-- $currencyname
-
-## File Reading Parameters
-
-## Custom API Reading Parameter
-
-## File Writing Parameters
-
-## Miscellaneous Parameters
-- $date
-- $time
 
 
