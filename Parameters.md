@@ -1,19 +1,20 @@
 # Parameters Overlook
-- [Users Parameters](https://github.com/StreamlabsSupport/Streamlabs-Chatbot/wiki/Parameters/_edit#users-parameters)
-- [My Channel Data Parameters](https://github.com/StreamlabsSupport/Streamlabs-Chatbot/wiki/Parameters/_edit#my-channel-data-parameters)
-- [User or Target Channel Data Parameters]()
-- [Chat Input Parameters](https://github.com/StreamlabsSupport/Streamlabs-Chatbot/wiki/Parameters/_edit#chat-input-parameters)
-- [Quote parameters]()
-- [Currency Parameters]()
-- [Currency Altering Parameters](https://github.com/StreamlabsSupport/Streamlabs-Chatbot/wiki/Parameters/_edit#currency-altering-parameters)
-- [Custom API Reading Parameter]()
-- [Sub / Follower Counts]()
-- [File Reading Parameters]()
-- [File Writing Parameters]()
-- [Miscellaneous Parameters]()
-  - [Date & Time](https://github.com/StreamlabsSupport/Streamlabs-Chatbot/wiki/Parameters#date--time)
-  - [Queue](https://github.com/StreamlabsSupport/Streamlabs-Chatbot/wiki/Parameters/_edit#queue)
-  - [Songrequest](https://github.com/StreamlabsSupport/Streamlabs-Chatbot/wiki/Parameters/_edit#songrequests)
+- [Chat Input Parameters](https://github.com/StreamlabsSupport/Streamlabs-Chatbot/wiki/Parameters#chat-input-parameters)
+- [Currency Altering Parameters](https://github.com/StreamlabsSupport/Streamlabs-Chatbot/wiki/Parameters#currency-altering-parameters)
+- [Currency Parameters](https://github.com/StreamlabsSupport/Streamlabs-Chatbot/wiki/Parameters#currency-parameters)
+- [Date & Time](https://github.com/StreamlabsSupport/Streamlabs-Chatbot/wiki/Parameters#date--time)
+- [File Reading Parameters](https://github.com/StreamlabsSupport/Streamlabs-Chatbot/wiki/Parameters#file-reading-parameters)
+- [File Writing Parameters](https://github.com/StreamlabsSupport/Streamlabs-Chatbot/wiki/Parameters#file-writing-parameters)
+- [Miscellaneous Parameters](https://github.com/StreamlabsSupport/Streamlabs-Chatbot/wiki/Parameters#miscellaneous-parameters)
+- [My Channel Data Parameters](https://github.com/StreamlabsSupport/Streamlabs-Chatbot/wiki/Parameters#my-channel-data-parameters)
+- [Queue Parameters](https://github.com/StreamlabsSupport/Streamlabs-Chatbot/wiki/Parameters#queue)
+- [Quote parameters](https://github.com/StreamlabsSupport/Streamlabs-Chatbot/wiki/Parameters#quote-parameters)
+- [Songrequest Parameters](https://github.com/StreamlabsSupport/Streamlabs-Chatbot/wiki/Parameters#songrequests)
+- [Sub / Follower Counts Parameters](https://github.com/StreamlabsSupport/Streamlabs-Chatbot/wiki/Parameters#sub--follower-counts)
+- [User or Target Channel Data Parameters](https://github.com/StreamlabsSupport/Streamlabs-Chatbot/wiki/Parameters#user-or-target-channel-data-parameters)
+- [Users Parameters](https://github.com/StreamlabsSupport/Streamlabs-Chatbot/wiki/Parameters#users-parameters)
+
+
 ## Users Parameters
 - $userid
   -  Displays the user’s id, in case of Twitch it’s the user’s name in lower case characters. Make sure to use $userid when using $addpoints, $removepoints, $givepoints parameters.
@@ -81,7 +82,7 @@ $addpoints, $removepoints, $givepoints parameters.
 - $dummy
   - This is a Dummy that will not post the message if there is nothing behind the command
 
-## Quote parameters
+## Quote Parameters
 - $randquote
   - Displays a random quote
 - $quotes
@@ -106,7 +107,6 @@ $addpoints, $removepoints, $givepoints parameters.
   - Displays the count of a specific command
   
   
-
 ## Currency Parameters
 - $currencyname
   - Displays currencyname
@@ -147,13 +147,15 @@ $addpoints, $removepoints, $givepoints parameters.
 > $newbalance(targetid) [Only Works inside of $addpoints, $givepoints or $removepoints]
 - Gets replaced with the remaining balance after a $removepoints, $addpoints or $givepoints transaction
 
-## Sub / Follower Counts
+
+## Sub / Follower Counts Parameters
 - $followercount
   - Displays your streams follower count
 - $subcount
   - Displays your streams subscriber count
 - $gwsubcount
   - Displays your streams gamewisp subscriber count  
+
 
 ## File Reading Parameters
 - $readline(FileLocation)
@@ -163,9 +165,6 @@ $addpoints, $removepoints, $givepoints parameters.
 - $readspecificline(FileLocation,LineNum)
   - Reads a specific line from the file (Starts from 0)  
 
-## Custom API Reading Parameter
-- $readapi(URL)
-  - Displays the text on the URL’s page.  
 
 ## File Writing Parameters
 > $savetofile("FileLocation","Text","Success Message","Fail Message")
@@ -173,21 +172,34 @@ $addpoints, $removepoints, $givepoints parameters.
 > $overwritefile("FileLocation","Text","SucceedMsg","FailMsg")
 - Overwrites all the data in the .txt file with the added text
 
+
 ## Miscellaneous Parameters
-### Date & Time
+- $readapi(URL)
+  - Displays the text on the URL’s page.  
+- $countdown(12:00 AM) or $countdown(04/05/2015 12:00 AM)
+  - Allows you to start a countdown from the current time to the set
+time/date
+- $countup(12:00 AM) or $countup(04/05/2015 12:00 AM)
+  - Allows you to set a start date for when the bot should start counting
+
+
+## Date & Time Parameters
 - $date
   - Displays the Date based on the format under Quote Settings
 - $time
   - Displays the caster’s time
-### Queue
+## Queue Parameters
 - $queuepos(targetid)
   - This will display the target’s position in the queue
 - $queue(amount)
   - This will display the first X amount of people in the queue
-### Songrequests
+
+
+## Songrequest Parameters
 - $currentsong and $requestedby
   - Return the current song that is being played through songrequest and the username of the users who requested it
 - $nextsong and $nextrequestedby 
   - Return the current song that is next in queue and the username of the users who requested it  
+
 
 
