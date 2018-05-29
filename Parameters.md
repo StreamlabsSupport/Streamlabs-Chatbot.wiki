@@ -204,15 +204,14 @@ time/date
 
 ## Event Parameters
 - $tier
-  - 
+  - Only usable in the GameWisp Chat Notification
 - $months
-  - 
-- $reward 
-  - 
-- $donationmsg
-  -
+  - Only usable in the GameWisp Chat Resub / Twitch Resub Notification
+- $reward
+  - Only usable in the GameWisp Chat Notification
 - $bits / $totalbits
-  -
+  - Only usable in the Cheer Chat Notification
+- $donationmsg
+  - Only usable in the Streamlabs Chat Notification
 - $viewers
-
-
+  - Only usable in the Host Chat Notification
