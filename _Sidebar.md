@@ -5,7 +5,4 @@
   + [Permissions & Usage](https://github.com/StreamlabsSupport/Streamlabs-Chatbot/wiki/Permissions-&-Usage)
   + [Built in Commands]()
   + [Basic Commands]()
-    + [Universal]()
-    + [Twitch]()
-    + [Mixer]()
-    + [Youtube]()
++ [Generated Textfiles]()
