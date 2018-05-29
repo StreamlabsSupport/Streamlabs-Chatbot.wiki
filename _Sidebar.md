@@ -1,6 +1,6 @@
 [Home](https://github.com/StreamlabsSupport/Streamlabs-Chatbot/wiki)
 
-+ [Commands]()
++ [Commands](https://github.com/StreamlabsSupport/Streamlabs-Chatbot/wiki/Commands)
   + [Parameters](https://github.com/StreamlabsSupport/Streamlabs-Chatbot/wiki/Parameters)
   + [Permissions & Usage](https://github.com/StreamlabsSupport/Streamlabs-Chatbot/wiki/Permissions-&-Usage)
   + [Built in Commands]()
