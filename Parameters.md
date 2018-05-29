@@ -3,6 +3,7 @@
 - [Currency Altering Parameters](https://github.com/StreamlabsSupport/Streamlabs-Chatbot/wiki/Parameters#currency-altering-parameters)
 - [Currency Parameters](https://github.com/StreamlabsSupport/Streamlabs-Chatbot/wiki/Parameters#currency-parameters)
 - [Date & Time](https://github.com/StreamlabsSupport/Streamlabs-Chatbot/wiki/Parameters#date--time)
+- [Event Parameters](https://github.com/StreamlabsSupport/Streamlabs-Chatbot/wiki/Parameters#event-parameters)
 - [File Reading Parameters](https://github.com/StreamlabsSupport/Streamlabs-Chatbot/wiki/Parameters#file-reading-parameters)
 - [File Writing Parameters](https://github.com/StreamlabsSupport/Streamlabs-Chatbot/wiki/Parameters#file-writing-parameters)
 - [Miscellaneous Parameters](https://github.com/StreamlabsSupport/Streamlabs-Chatbot/wiki/Parameters#miscellaneous-parameters)
@@ -201,5 +202,17 @@ time/date
 - $nextsong and $nextrequestedby 
   - Return the current song that is next in queue and the username of the users who requested it  
 
+## Event Parameters
+- $tier
+  - 
+- $months
+  - 
+- $reward 
+  - 
+- $donationmsg
+  -
+- $bits / $totalbits
+  -
+- $viewers
 
 
