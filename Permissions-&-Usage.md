@@ -49,7 +49,7 @@ Example edit usage:
 
 > `DC` Discord Chat
 
-> `DW` Discord Whisper (DM)
+> `DW` Discord Whisper (direct message)
 
 > `DB` Discord Both
 
