@@ -5,7 +5,7 @@
   + [Permissions & Usage](https://github.com/StreamlabsSupport/Streamlabs-Chatbot/wiki/Permissions-&-Usage)
   + [Built in Commands]()
   + [Basic Commands]()
-+ [Generated Textfiles]()
++ [Generated Textfiles](https://github.com/StreamlabsSupport/Streamlabs-Chatbot/wiki/Generated-Textfiles)
 + [Guides]()
   + [Online Sync](https://github.com/StreamlabsSupport/Streamlabs-Chatbot/wiki/Online-Sync)  
   + [Current Song Overlay]()
