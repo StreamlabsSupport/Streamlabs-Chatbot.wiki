@@ -17,5 +17,20 @@ The following commands are to handle commands from chat. These commands are all 
 - `!Command Cooldown (command) (minutes) ` !Command Cooldown !counter 5
 - `!Command UserCooldown (command) (minutes)` !Command UserCooldown !counter 3
 
+</details>
 
+## Betting management through commands
+The commands in the list below is for `EDITORS` only unless anything else is specified at the end inside [Square Brackets]
+
+<details>
+  <summary>Click to show Betting Commands</summary>  
+
+- `!bet (id) (amount)` !bet 0 500 [EVERYONE] 
+- `!betting start BettingOn|PayoutPercentage|Min|Max|MultiBetting|Options` !betting start Will Ankh Survive?|35|1|100|Yes|No|Maybe
+- `!betting start BettingOn|Options` !betting start Will Ankh Survive?|Yes|No|Maybe
+- `!betting stop` !betting stop
+- `!betting abort` !betting abort
+- `!betting winner (id)` !betting winner 0 
+
+  
 </details>
