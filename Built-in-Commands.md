@@ -1,8 +1,24 @@
 # Built in Commands
 By default the bot comes with a couple of commands. Most of these commands have special functions that makes them impossible to add as custom commands. If you want to change the response to these built in commands you can do so in `settings` ⚙️ -> `localization`
 
-## Command Management 
-The following commands are to handle commands from chat. These commands are all usable by `EDITORS` only.  
+
+## Betting
+The commands in the list below is for `EDITORS` only unless anything else is specified at the end inside [Square Brackets]
+
+<details>
+  <summary>Click to show Betting Commands</summary>  
+
+- `!bet (id) (amount)` !bet 0 500 [EVERYONE] 
+- `!betting start BettingOn|PayoutPercentage|Min|Max|MultiBetting|Options` !betting start Will Ankh Survive?|35|1|100|Yes|No|Maybe
+- `!betting start BettingOn|Options` !betting start Will Ankh Survive?|Yes|No|Maybe
+- `!betting stop` !betting stop
+- `!betting abort` !betting abort
+- `!betting winner (id)` !betting winner 0 
+</details>
+
+
+## Command
+These commands are all usable by `EDITORS` only.  
 *P.S. You can add editors in the users tab inside the chatbot*
 
 <details>
@@ -16,21 +32,133 @@ The following commands are to handle commands from chat. These commands are all 
 - `!Enable (command) (true/false) ` !enable !counter false
 - `!Command Cooldown (command) (minutes) ` !Command Cooldown !counter 5
 - `!Command UserCooldown (command) (minutes)` !Command UserCooldown !counter 3
+</details>
+
+
+## Dashboard
+These commands are all usable by `EDITORS` only. 
+*P.S. You can add editors in the users tab inside the chatbot*
+
+<details>
+  <summary>Click to show dashboard commands</summary>  
+
+- `!status (message)` !Status [24h] Charity Stream!
+- `!game (message)` !game Fortnite
+- `!starthost` !starthost
+- `!stophost` !stophost
+</details>
+
+
+## Giveaway
+These commands are all usable by `EDITORS` only.  
+*P.S. You can add editors in the users tab inside the chatbot*
+
+<details>
+  <summary>Click to show giveaway commands</summary>  
+
+- `!giveaway start command|prize|MaxEntriesPerUser|Entrycost|Permission` !giveaway start !giveaway|print 15x15|1|15|everyone
+- `!giveaway start command|prize|permission` !giveaway start !giveaway|print 15x15|everyone
+- `!giveaway close` !giveaway close
+- `!giveaway winner` !giveaway winner
+</details>
+
+
+## Points
+**Important note** If you change the default !points command in the currency tab you need to replace !points with the new command in the examples below.
+These commands are all usable by `EDITORS` only.  
+*P.S. You can add editors in the users tab inside the chatbot*
+
+<details>
+  <summary>Click to show poll commands</summary>  
+
+- `!points` !points [Everyone]
+- ``
+- ``
+- ``
+- ``
+
 
 </details>
 
-## Betting management through commands
-The commands in the list below is for `EDITORS` only unless anything else is specified at the end inside [Square Brackets]
+
+## Poll
+These commands are all usable by `EDITORS` only.  
+*P.S. You can add editors in the users tab inside the chatbot*
 
 <details>
-  <summary>Click to show Betting Commands</summary>  
+  <summary>Click to show poll commands</summary>  
 
-- `!bet (id) (amount)` !bet 0 500 [EVERYONE] 
-- `!betting start BettingOn|PayoutPercentage|Min|Max|MultiBetting|Options` !betting start Will Ankh Survive?|35|1|100|Yes|No|Maybe
-- `!betting start BettingOn|Options` !betting start Will Ankh Survive?|Yes|No|Maybe
-- `!betting stop` !betting stop
-- `!betting abort` !betting abort
-- `!betting winner (id)` !betting winner 0 
+- `!poll start VotingOn|Cost|MaxVotes|MultiVoting|Options` !poll start Pinapple on pizza?|100|1|false|Yes|No
+- `!poll start VotingOn|Options` !poll start What should I play next?|Fortnite|Realm Royale
+- `!poll stop` !poll stop 
+</details>
 
-  
+
+## Queue
+These commands are all usable by `EDITORS` only unless anything else is specified at the end inside [Square Brackets].
+*P.S. You can add editors in the users tab inside the chatbot*
+
+<details>
+  <summary>Click to show queue commands</summary>  
+
+- `!join (note)` !join 1v1 random chmapion [Everyone]
+- `!queue open (game)` !queue open Fortnite
+- `!queue close` !queue close
+- `!queue clear` !queue clear
+</details>
+
+
+## Quotes
+These commands are all usable by `EDITORS` only.  
+*P.S. You can add editors in the users tab inside the chatbot*
+
+<details>
+  <summary>Click to show quotes commands</summary>  
+
+- `!quote edit (id) (text)` !quote edit 0 "Is this bot real?" - Castorr91 [28/07/2018]
+- `!quote remove (id)` !quote remove 1 
+</details>
+
+
+## Settings
+These commands are all usable by `EDITORS` only.  
+*P.S. You can add editors in the users tab inside the chatbot*
+
+<details>
+  <summary>Click to show setting commands</summary>  
+
+- `!reg add (name)` !reg add AnkhHeart
+- `!reg remove (name)` !reg remove Ankhheart
+- `!sub add (name)` !sub add Ankhheart
+- `!sub remove (name)` !sub remove Ankhheart
+- `!blacklist add (name)` !blacklist add Ankhheart
+- `!blacklist remove (name)`  !blacklist remove Ankhheart
+</details>
+
+
+## Songrequest
+These commands are all usable by `EDITORS` only unless anything else is specified at the end inside [Square Brackets].
+*P.S. You can add editors in the users tab inside the chatbot*
+
+<details>
+  <summary>Click to show songrequest commands</summary>  
+
+- `!songblacklist add (id)` !songblacklist add dQw4w9WgXcQ
+- `!songblacklist remove (id)` !songblacklist remove dQw4w9WgXcQ
+- `!volume (number)` !volume 50
+- `!wrongsong` !wrongsong [Everyone]
+</details>
+
+
+## Timers
+These commands are all usable by `EDITORS` only.  
+*P.S. You can add editors in the users tab inside the chatbot*
+
+<details>
+  <summary>Click to show timer commands</summary>  
+
+- `!timer Add (command) (response)` !timer add !timer1 This is an example timer
+- `!timer edit (name) (response)` !timer edit !timer1 This is example timer #1
+- `!activate (timer) (true/false) ` !activate !timer1 false
+- `!timer remove (name)` !timer remove !timer1
 </details>
