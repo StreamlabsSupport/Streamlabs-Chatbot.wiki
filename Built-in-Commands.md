@@ -8,7 +8,7 @@ The commands in the list below is for `EDITORS` only unless anything else is spe
 <details>
   <summary>Click to show Betting Commands</summary>  
 
-- `!bet (id) (amount)` !bet 0 500 [EVERYONE] 
+- `!bet (id) (amount)` !bet 0 500 **[Everyone] **
 - `!betting start BettingOn|PayoutPercentage|Min|Max|MultiBetting|Options` !betting start Will Ankh Survive?|35|1|100|Yes|No|Maybe
 - `!betting start BettingOn|Options` !betting start Will Ankh Survive?|Yes|No|Maybe
 - `!betting stop` !betting stop
@@ -18,7 +18,7 @@ The commands in the list below is for `EDITORS` only unless anything else is spe
 
 
 ## Command
-These commands are all usable by `EDITORS` only.  
+These commands are all usable by `EDITORS` only unless anything else is specified at the end inside [Square Brackets] 
 *P.S. You can add editors in the users tab inside the chatbot*
 
 <details>
@@ -36,7 +36,7 @@ These commands are all usable by `EDITORS` only.
 
 
 ## Dashboard
-These commands are all usable by `EDITORS` only. 
+These commands are all usable by `EDITORS` only unless anything else is specified at the end inside [Square Brackets]
 *P.S. You can add editors in the users tab inside the chatbot*
 
 <details>
@@ -50,7 +50,7 @@ These commands are all usable by `EDITORS` only.
 
 
 ## Giveaway
-These commands are all usable by `EDITORS` only.  
+These commands are all usable by `EDITORS` only unless anything else is specified at the end inside [Square Brackets]
 *P.S. You can add editors in the users tab inside the chatbot*
 
 <details>
@@ -72,17 +72,19 @@ These commands are all usable by `EDITORS` only.
   <summary>Click to show poll commands</summary>  
 
 - `!points` !points [Everyone]
-- ``
-- ``
-- ``
-- ``
-
+- `!points add (name) (amount)` !points add AnkhHeart 100
+- `!points remove (name) (amount)` !points remove AnkhHeart 100
+- `!points add +active (amount)` !points add +active 100
+- `!points remove +active (amount)` !points remove +active 100
+- `!points add +viewers (amount)` !points add +viewers 100
+- `!points remove +viewers (amount)` !points remove +viewers 100
+- `!transfer (old name) (new name)` !transfer MohammedBaraax1 MohammedBaraax
 
 </details>
 
 
 ## Poll
-These commands are all usable by `EDITORS` only.  
+These commands are all usable by `EDITORS` only unless anything else is specified at the end inside [Square Brackets]
 *P.S. You can add editors in the users tab inside the chatbot*
 
 <details>
@@ -101,7 +103,7 @@ These commands are all usable by `EDITORS` only unless anything else is specifie
 <details>
   <summary>Click to show queue commands</summary>  
 
-- `!join (note)` !join 1v1 random chmapion [Everyone]
+- `!join (note)` !join 1v1 random chmapion **[Everyone]**
 - `!queue open (game)` !queue open Fortnite
 - `!queue close` !queue close
 - `!queue clear` !queue clear
@@ -109,19 +111,21 @@ These commands are all usable by `EDITORS` only unless anything else is specifie
 
 
 ## Quotes
-These commands are all usable by `EDITORS` only.  
+These commands are all usable by `EDITORS` only unless anything else is specified at the end inside [Square Brackets]
 *P.S. You can add editors in the users tab inside the chatbot*
 
 <details>
   <summary>Click to show quotes commands</summary>  
-
+- `!quote add (text)` !quote add "I am a cat" - AnkhHeart **[Add Permission]**
+- `!quote` !quote [View Permission]
+- `!quote (id)` !quote 0 **[View Permission]**
 - `!quote edit (id) (text)` !quote edit 0 "Is this bot real?" - Castorr91 [28/07/2018]
 - `!quote remove (id)` !quote remove 1 
 </details>
 
 
 ## Settings
-These commands are all usable by `EDITORS` only.  
+These commands are all usable by `EDITORS` only unless anything else is specified at the end inside [Square Brackets] 
 *P.S. You can add editors in the users tab inside the chatbot*
 
 <details>
@@ -146,12 +150,12 @@ These commands are all usable by `EDITORS` only unless anything else is specifie
 - `!songblacklist add (id)` !songblacklist add dQw4w9WgXcQ
 - `!songblacklist remove (id)` !songblacklist remove dQw4w9WgXcQ
 - `!volume (number)` !volume 50
-- `!wrongsong` !wrongsong [Everyone]
+- `!wrongsong` !wrongsong **[Everyone]**
 </details>
 
 
 ## Timers
-These commands are all usable by `EDITORS` only.  
+These commands are all usable by `EDITORS` only unless anything else is specified at the end inside [Square Brackets]  
 *P.S. You can add editors in the users tab inside the chatbot*
 
 <details>
