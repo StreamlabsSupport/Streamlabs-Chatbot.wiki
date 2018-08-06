@@ -8,3 +8,18 @@ Welcome to the Streamlabs Chatbot wiki!
   
 Documentation:  
 [Twitch](https://cdn.streamlabs.com/chatbot/Documentation_Twitch.pdf) | [YouTube](https://cdn.streamlabs.com/chatbot/Documentation_Youtube.pdf) | [Mixer](https://cdn.streamlabs.com/chatbot/Documentation_Mixer.pdf)  
+
+
+***
+
+
+Pages on this Wiki
+
++ [Commands](https://github.com/StreamlabsSupport/Streamlabs-Chatbot/wiki/Commands)
+  + [Parameters](https://github.com/StreamlabsSupport/Streamlabs-Chatbot/wiki/Parameters)
+  + [Permissions & Usage](https://github.com/StreamlabsSupport/Streamlabs-Chatbot/wiki/Permissions-&-Usage)
+  + [Built in Commands](https://github.com/StreamlabsSupport/Streamlabs-Chatbot/wiki/Built-in-Commands)
++ [Generated Textfiles](https://github.com/StreamlabsSupport/Streamlabs-Chatbot/wiki/Generated-Textfiles)
++ [Guides]()
+  + [Online Sync](https://github.com/StreamlabsSupport/Streamlabs-Chatbot/wiki/Online-Sync)  
+  + [Connect to Discord](https://github.com/StreamlabsSupport/Streamlabs-Chatbot/wiki/Connect-to-Discord)
