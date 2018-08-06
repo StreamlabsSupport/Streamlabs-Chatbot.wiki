@@ -1,10 +1,10 @@
 [Home](https://github.com/StreamlabsSupport/Streamlabs-Chatbot/wiki)
 
 + [Commands](https://github.com/StreamlabsSupport/Streamlabs-Chatbot/wiki/Commands)
+  + [Built in Commands](https://github.com/StreamlabsSupport/Streamlabs-Chatbot/wiki/Built-in-Commands)
   + [Parameters](https://github.com/StreamlabsSupport/Streamlabs-Chatbot/wiki/Parameters)
   + [Permissions & Usage](https://github.com/StreamlabsSupport/Streamlabs-Chatbot/wiki/Permissions-&-Usage)
-  + [Built in Commands](https://github.com/StreamlabsSupport/Streamlabs-Chatbot/wiki/Built-in-Commands)
 + [Generated Textfiles](https://github.com/StreamlabsSupport/Streamlabs-Chatbot/wiki/Generated-Textfiles)
 + [Guides]()
-  + [Online Sync](https://github.com/StreamlabsSupport/Streamlabs-Chatbot/wiki/Online-Sync)  
   + [Connect to Discord](https://github.com/StreamlabsSupport/Streamlabs-Chatbot/wiki/Connect-to-Discord)
+  + [Online Sync](https://github.com/StreamlabsSupport/Streamlabs-Chatbot/wiki/Online-Sync)  
