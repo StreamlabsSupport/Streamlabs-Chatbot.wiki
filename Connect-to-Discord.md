@@ -5,12 +5,12 @@ Streamlabs Chatbot can join your discord server to let your viewers know when yo
 ***
 
 
-[Step 1: Setting up the application  ]()  
-[Step 2: Finding Client ID]()  
-[Step 3: Paste the client id into the Chatbot and select server]()  
-[Step 4: Finding the Oauth Token ]()  
-[Step 5: Inserting OAuth token]()  
-[Step 6: Input Bot Channel]()  
+[Step 1: Setting up the application  ](https://github.com/StreamlabsSupport/Streamlabs-Chatbot/wiki/Connect-to-Discord#step-1-setting-up-the-application)  
+[Step 2: Finding Client ID](https://github.com/StreamlabsSupport/Streamlabs-Chatbot/wiki/Connect-to-Discord#step-2-finding-client-id)  
+[Step 3: Paste the client id into the Chatbot and select server](https://github.com/StreamlabsSupport/Streamlabs-Chatbot/wiki/Connect-to-Discord#step-3-paste-the-client-id-into-the-chatbot-and-select-server)  
+[Step 4: Finding the Oauth Token ](https://github.com/StreamlabsSupport/Streamlabs-Chatbot/wiki/Connect-to-Discord#step-4-finding-the-oauth-token)  
+[Step 5: Inserting OAuth token](https://github.com/StreamlabsSupport/Streamlabs-Chatbot/wiki/Connect-to-Discord#step-5-inserting-oauth-token)  
+[Step 6: Input Bot Channel](https://github.com/StreamlabsSupport/Streamlabs-Chatbot/wiki/Connect-to-Discord#step-6-input-bot-channel)  
 
 
 ***
