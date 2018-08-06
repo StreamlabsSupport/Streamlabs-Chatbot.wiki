@@ -7,4 +7,4 @@
 + [Generated Textfiles](https://github.com/StreamlabsSupport/Streamlabs-Chatbot/wiki/Generated-Textfiles)
 + [Guides]()
   + [Online Sync](https://github.com/StreamlabsSupport/Streamlabs-Chatbot/wiki/Online-Sync)  
-  + [Current Song Overlay]()
+  + [Connect to Discord](https://github.com/StreamlabsSupport/Streamlabs-Chatbot/wiki/Connect-to-Discord)
