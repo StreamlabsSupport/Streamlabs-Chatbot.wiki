@@ -7,4 +7,5 @@
 + [Generated Textfiles](https://github.com/StreamlabsSupport/Streamlabs-Chatbot/wiki/Generated-Textfiles)
 + [Guides]()
   + [Connect to Discord](https://github.com/StreamlabsSupport/Streamlabs-Chatbot/wiki/Connect-to-Discord)
+    + [Link Discord & Twitch](https://github.com/StreamlabsSupport/Streamlabs-Chatbot/wiki/Link-Discord-and-Twitch)
   + [Online Sync](https://github.com/StreamlabsSupport/Streamlabs-Chatbot/wiki/Online-Sync)  
