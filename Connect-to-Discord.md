@@ -11,7 +11,7 @@ Streamlabs Chatbot can join your discord server to let your viewers know when yo
 [Step 4: Finding the Oauth Token ](https://github.com/StreamlabsSupport/Streamlabs-Chatbot/wiki/Connect-to-Discord#step-4-finding-the-oauth-token)  
 [Step 5: Inserting OAuth token](https://github.com/StreamlabsSupport/Streamlabs-Chatbot/wiki/Connect-to-Discord#step-5-inserting-oauth-token)  
 [Step 6: Input Bot Channel](https://github.com/StreamlabsSupport/Streamlabs-Chatbot/wiki/Connect-to-Discord#step-6-input-bot-channel)  
-
+[Step 7: Link Discord and Twitch]()
 
 ***
 
@@ -105,3 +105,7 @@ In the image below I want the bot to be active in #commands so I put "commands" 
 
 4. Now hit the "Connect" button and the bot should connect within a couple of seconds  
 ![](https://i.imgur.com/L2cd55f.png)
+
+## Step 7: Link Discord and Twitch   
+The final step is something **everyone** who wants to use the bot in discord must do.  
+You can find the final step over [HERE]()
