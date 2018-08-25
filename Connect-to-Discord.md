@@ -108,4 +108,4 @@ In the image below I want the bot to be active in #commands so I put "commands" 
 
 ## Step 7: Link Discord and Twitch   
 The final step is something **everyone** who wants to use the bot in discord must do.  
-You can find the final step over [HERE]()
+You can find the final step over [HERE](https://github.com/StreamlabsSupport/Streamlabs-Chatbot/wiki/Link-Discord-and-Twitch)
