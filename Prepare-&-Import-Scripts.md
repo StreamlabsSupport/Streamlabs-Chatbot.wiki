@@ -4,7 +4,7 @@ When first starting out with scripts you have to do a little bit of preparation 
 ***
 
 [Download and install Python 2.7.13](https://github.com/StreamlabsSupport/Streamlabs-Chatbot/wiki/Prepare-&-Import-Scripts#downaload-and-install-python)  
-[Configure scripts tab]()  
+[Configure scripts tab](https://github.com/StreamlabsSupport/Streamlabs-Chatbot/wiki/Prepare-&-Import-Scripts#configure-scripts-tab)  
 [Import scripts into your bot]()  
 
 ## Downaload and install Python  
