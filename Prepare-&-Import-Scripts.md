@@ -5,7 +5,7 @@ When first starting out with scripts you have to do a little bit of preparation 
 
 [Download and install Python 2.7.13](https://github.com/StreamlabsSupport/Streamlabs-Chatbot/wiki/Prepare-&-Import-Scripts#downaload-and-install-python)  
 [Configure scripts tab](https://github.com/StreamlabsSupport/Streamlabs-Chatbot/wiki/Prepare-&-Import-Scripts#configure-scripts-tab)  
-[Import scripts into your bot]()  
+[Import scripts into your bot](https://github.com/StreamlabsSupport/Streamlabs-Chatbot/wiki/Prepare-&-Import-Scripts#import-scripts-into-your-bot)  
 
 ## Downaload and install Python  
 1. Download Python from [HERE](https://www.python.org/downloads/release/python-2713/) make sure you select the same download as in the picture below even if you have a 64-bit OS.
