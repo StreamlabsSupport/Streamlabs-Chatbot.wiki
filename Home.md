@@ -25,4 +25,7 @@ Pages on this Wiki
 + [Guides]()
   + [Connect to Discord](https://github.com/StreamlabsSupport/Streamlabs-Chatbot/wiki/Connect-to-Discord)
     + [Link Discord & Twitch](https://github.com/StreamlabsSupport/Streamlabs-Chatbot/wiki/Link-Discord-and-Twitch)
-  + [Online Sync](https://github.com/StreamlabsSupport/Streamlabs-Chatbot/wiki/Online-Sync)  
+  + [Online Sync](https://github.com/StreamlabsSupport/Streamlabs-Chatbot/wiki/Online-Sync) 
++ [Scripts]()
+  + [Prepare and Import scirpts](https://github.com/StreamlabsSupport/Streamlabs-Chatbot/wiki/Prepare-&-Import-Scripts)
+  + [Add overlay to scene](https://github.com/StreamlabsSupport/Streamlabs-Chatbot/wiki/Script-overlays) 
