@@ -16,7 +16,7 @@ When first starting out with scripts you have to do a little bit of preparation 
 
 ## Configure scripts tab
 1. In Streamlabs Chatbot go to your scripts tab and click the ⚙️  icon in the top right corner to access your script settings.  
-> *NOTE: If your scripts tab isn't showing up you need to connect/reconnect bot and streamer under connections 👤.*   
+> *NOTE: If your scripts tab isn't showing up you need to connect/reconnect bot and streamer under connections* 👤   
   
 2. For the "Python 2.7.13 Directory" you need to set the **Lib** folder located in the Python folder you get from installing. By default this is `C:\Python27\Lib` so unless you changed anything during the setup you can use this path. If you made any changes you will have to adjust the path accordingly.   
 ![](https://i.imgur.com/JV8LzOv.png)
