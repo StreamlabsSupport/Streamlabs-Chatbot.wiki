@@ -112,41 +112,43 @@ $addpoints, $removepoints, $givepoints parameters.
 - $currencyname
   - Displays currencyname
 - $points
-  - Displays the amount of points of the user or target
+  - Displays the amount of points of the user* or target
 - $pointstext
-  - Displays the amount of points of the user or target nicely formatted
+  - Displays the amount of points of the user* or target nicely formatted
 - $raids
   - Displays amount of times the user or target has raided the channel
 - $rank
-  - Displays the users rank
+  - Displays the users* rank
 - $hours
-  - Displays amount of hours the user or target has been in the stream
+  - Displays amount of hours the user* or target has been in the stream
 - $level
-  - Displays the users level (legacy parameter, $points/50)
+  - Displays the users* level (legacy parameter, $points/50)
 - $toppoints(X)
   - Displays top X amount of users based on points (Except Caster & Bots)
 - $tophours(X)
   - Displays top X amount of users based on hours(Except Caster & Bots)
 - $pointspos
-  - Displays the users position in the ranking based on amount of points (local currency only)
+  - Displays the users* position in the ranking based on amount of points (local currency only)
 - $hourspos
-  - Displays the users position in the ranking based on amount of hours (local currency only)
-- $nextrankreq
-  - Displays the amount of points/hours the user requires for his next rank
-- $nextrank
-  - Displays the next rank that the user can achieve
+  - Displays the users* position in the ranking based on amount of hours (local currency only)
+- $nxtrankreq
+  - Displays the amount of points/hours the user* requires for his next rank
+- $nxtrank
+  - Displays the next rank that the user* can achieve 
+
+> \* *Has to be used together with one of the [Users Parameters](https://github.com/StreamlabsSupport/Streamlabs-Chatbot/wiki/Parameters#users-parameters)*
 
 ## Currency Altering Parameters
-> $addpoints("targetid","min","max","success message","fail message")
-- Adds points to a certain user and sends a message upon succeeding / failing
-> $removepoints("targetid","min","max","success message","fail message","forceremove true or false")
-- Removes points from a certain user and sends a message upon succeeding/failing. Force remove(true/false) removes points even if the user doesn’t have enough.
-> $givepoints("fromid","toid","num","success message","fail message","forcegive true or false")
-- Gives points from one person to another
-> $value [Only Works inside of $addpoints, $givepoints or $removepoints]
-- Gets replaced with the random value between min & max
-> $newbalance(targetid) [Only Works inside of $addpoints, $givepoints or $removepoints]
-- Gets replaced with the remaining balance after a $removepoints, $addpoints or $givepoints transaction
+- $addpoints("targetid","min","max","success message","fail message")
+  - Adds points to a certain user and sends a message upon succeeding / failing
+- $removepoints("targetid","min","max","success message","fail message","forceremove true or false")
+  - Removes points from a certain user and sends a message upon succeeding/failing. Force remove(true/false) removes points even if the user doesn’t have enough.
+- $givepoints("fromid","toid","num","success message","fail message","forcegive true or false")
+  - Gives points from one person to another
+- $value [Only Works inside of $addpoints, $givepoints or $removepoints]
+  - Gets replaced with the random value between min & max
+- $newbalance(targetid) [Only Works inside of $addpoints, $givepoints or $removepoints]
+  - Gets replaced with the remaining balance after a $removepoints, $addpoints or $givepoints transaction
 
 
 ## Sub / Follower Counts Parameters
@@ -168,10 +170,10 @@ $addpoints, $removepoints, $givepoints parameters.
 
 
 ## File Writing Parameters
-> $savetofile("FileLocation","Text","Success Message","Fail Message")
-- Adds to the end of the file and creates new line
-> $overwritefile("FileLocation","Text","SucceedMsg","FailMsg")
-- Overwrites all the data in the .txt file with the added text
+- $savetofile("FileLocation","Text","Success Message","Fail Message")
+  - Adds to the end of the file and creates new line
+- $overwritefile("FileLocation","Text","SucceedMsg","FailMsg")
+  - Overwrites all the data in the .txt file with the added text
 
 
 ## Miscellaneous Parameters
